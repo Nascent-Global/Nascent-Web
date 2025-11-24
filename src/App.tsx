@@ -1,10 +1,16 @@
+import { Route, Routes } from "react-router-dom"
+import Layout from "./layout/Layout"
 
 function App() {
 
 
   return (
     <>
-      <h1 className="bg-red-700">Welcome to the Nascent World.</h1>
+      <Routes>
+        <Route path="/" element={<Layout/>}> 
+        
+        </Route>
+      </Routes>
     </>
   )
 }
