@@ -8,7 +8,7 @@ const Footer: FC = () => {
     {/* logo and description */}
     <div className="w-full max-w-sm space-y-10">
       <div className="flex items-center gap-2">
-        <img src="/nascent-light-logo.svg" alt="nascent-logo" className="h-8" />
+        <img src="/nascent-light-logo.svg" alt="nascent-logo" className="h-18" />
         <span className="tracking-[0.4em] text-sm font-light">ASCENT</span>
       </div>
 
@@ -18,8 +18,8 @@ const Footer: FC = () => {
         By the student, For the student.
       </p>
         {/* Socials */}
-      <div className="flex items-center gap-4">
-        <a className="w-9 h-9 flex items-center justify-center bg-white/15 rounded-full backdrop-blur-md hover:bg-white/25 transition">
+      <div className="flex items-center gap-3">
+        <a  className="w-9 h-9 flex items-center justify-center bg-white/15 rounded-full backdrop-blur-md hover:bg-white/25 transition">
           <img src="/logo-white.png" alt="" className="h-4" />
         </a>
         <a className="w-9 h-9 flex items-center justify-center bg-white/15 rounded-full backdrop-blur-md hover:bg-white/25 transition">
