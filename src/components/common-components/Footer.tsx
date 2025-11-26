@@ -6,13 +6,12 @@ const Footer: FC = () => {
   <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between md:items-start gap-14 md:gap-20">
 
     {/* logo and description */}
-    <div className="w-full max-w-sm space-y-10">
-      <div className="flex items-center gap-2">
-        <img src="/nascent-light-logo.svg" alt="nascent-logo" className="h-18" />
+    <div className="w-fit max-w-sm space-y-10 flex flex-col">
+      <div className=" flex items-baseline justify-items-start ml-0">
+        <img src="/nascent-light-logo.svg" alt="nascent-logo" className="h-14" />
         <span className="tracking-[0.4em] text-sm font-light">ASCENT</span>
       </div>
-
-      <p className="text-[15px] leading-7 opacity-80">
+      <p className="text-[1em] leading-7 opacity-80">
         We are a collaboration of students working to make life easier for
         students. <br />
         By the student, For the student.
@@ -29,7 +28,7 @@ const Footer: FC = () => {
           <img src="/Discord-Symbol-White.png" alt="" className="h-4" />
         </a>
       </div>
-    </div>
+    </div>HC vidya Balan messages. 
 
     {/* links */}
     <div>
