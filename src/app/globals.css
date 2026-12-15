@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --canvas: oklch(0.985 0.003 235);
+  --ink-run: oklch(0.68 0.15 230);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --canvas: oklch(0.11 0.012 235);
+  }
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--canvas);
+}
+
+.landing {
+  display: grid;
+  min-height: 100svh;
+  overflow: hidden;
+  place-items: center;
+}
+
+.mark {
+  position: relative;
+  width: min(92vw, 980px, 82svh);
+}
+
+.mark-image-light,
+.mark-image-dark {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.mark-image-dark {
+  display: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  .mark-image-light {
+    display: none;
+  }
+
+  .mark-image-dark {
+    display: block;
+  }
+}
+
+.ink-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 115.4%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.ink-trail {
+  fill: none;
+  stroke: var(--ink-run);
+  stroke-linecap: round;
+  stroke-width: 7;
+}
+
+.ink-drop {
+  fill: var(--ink-run);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ink-overlay {
+    display: none;
+  }
+}
